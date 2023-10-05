@@ -1,21 +1,17 @@
-ROLL NO      STUDENT NAME                                          YOUTUBE LINK 
- 404        bABHISHEK M. K                         https://youtu.be/_GHsyB4m2sI?Si=e_cY2CNnIOgqjqzv, 
-                                                   https://youtu.be/zsOETvtz8uY?Si=Fp-cidARpNxn52YJ
-                                                         
- 468         SUDEEP S TALAWAR                      https://youtu.be/boZao7DMhT4?si=hAbf_V4PBPDnpPwE
-                                                   https://www.instructables.com/Arduino-Lilypad-Slipper-Automatic-Foot-  
-                                                                      MASSAGER\
- 450     SIDDAROODHA RAMAPPA MULAWAD               https://www.hackster.io/dheld/programmable-scalp-massager-7b43c7
-                                                   https://youtu.be/8WKVKcXWaTk?si=CfpnkapsFO-oZhmy
-                                      
- 457    KIRAN CHANDRASHEKHAR LONI                  https://youtu.be/XR5Sr5ghPK8?si=VdMivUHCVZYY0t8T
-                                                   https://youtu.be/boZao7DMhT4?si=hAbf_V4PBPDnpPwA           
+ROLL NO    STUDENT NAME                                          YOUTUBE LINK 
 
-COMPONENTS USED ARE 
-  1]Lillypad Accelerometer Boards
-  2]LillyPad Arduino 328 Main Board
-  3]9V battery (generic]
-  4]BrainNet Placement Cap
-  5]Pancake Vibrating 12mm Flat Moto
-  6]Adafruit JST-PH Battery Extension Cable - 500mm
-             
+                                                         
+ 468       SUDEEP S TALAWAR                                  https://youtu.be/boZao7DMhT4?si=hAbf_V4PBPDnpPwE
+                                                             https://www.instructables.com/Arduino-Lilypad-Slipper-Automatic-Foot-  
+                                                                      MASSAGER\
+ 450       SIDDAROODHA RAMAPPA MULAWAD                       https://www.hackster.io/dheld/programmable-scalp-massager-7b43c7
+                                                             https://youtu.be/8WKVKcXWaTk?si=CfpnkapsFO-oZhmy
+                                      
+ 457       KIRAN CHANDRASHEKHAR LONI                         https://youtu.be/XR5Sr5ghPK8?si=VdMivUHCVZYY0t8T
+                                                             https://youtu.be/boZao7DMhT4?si=hAbf_V4PBPDnpPwA
+ 
+  404      ABHISHEK M. K                                     https://youtu.be/_GHsyB4m2sI?Si=e_cY2CNnIOgqjqzv, 
+                                                             https://youtu.be/zsOETvtz8uY?Si=Fp-cidARpNxn52YJ
+
+         
+
