@@ -1,4 +1,4 @@
-* * *** */==/*			
+		
 |Subfunctions         |	      | Concept 1         |	  |Concept 2      |	  | Concept 3    |             |Concept 4   |
 |Machine shape        |       |  cubiod	          |       |  roller       |	  | L shape      |	       |chair type  |
 				
