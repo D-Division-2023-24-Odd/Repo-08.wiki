@@ -1,4 +1,4 @@
-		
+
 |Subfunctions         |	      | Concept 1         |	  |Concept 2      |	  | Concept 3    |             |Concept 4   |
 |Machine shape        |       |  cubiod	          |       |  roller       |	  | L shape      |	       |chair type  |
 				
@@ -12,4 +12,4 @@
 |controlling type     |	      | manual control    |	   | C N C        |       |manual control|              |P L C        |   
 				
 				
-|switching on/off type|	      | push button switch|	   |rocker switch |	  |toggle switch |	        |rocker switch|
+|switching on/off type|	      | push button switch|	   |rocker switch |	  |toggle switch |	        |rocker swicth|
