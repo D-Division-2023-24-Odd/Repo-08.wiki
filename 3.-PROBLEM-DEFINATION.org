@@ -23,20 +23,13 @@ TABLE 1 QUESTION AND ANSWER
 |10    |  |should the machine be asthetically good or not                  |good||objective|
 |11    |  |how the massage should be procssed	                           |vibrating||function|
 
-
-
-
-
-Massage 	1] sense the the body
-	2] auto off rather removing from skin
-	3] regulating vibrating level
-	4] pour oil drop by drop
-	5]process indication
-	6] oil massaging
-	7] should be able to store oil 
-	8] cooling function
-	9] on/off
-
+--------------------------------------------------------------------------------------------------------------------------------------------------
+3.2 IDENTIFYING CLIENT^S OBJECTIVES
+--------------------------------------------------------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------------------------------------------------------------
+ TABLE 1:- OBJECTIVES IDENTIFIED
+--------------------------------------------------------------------------------------------------------------------------------------------------
+|SL/NO|                 |OBJECTIVES|
 
 
 
