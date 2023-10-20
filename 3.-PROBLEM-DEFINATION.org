@@ -6,7 +6,7 @@ Our mission is to provide exceptional therapeutic massage services with primary 
 
 
 -------------------------------------------------------------------------------------------------------------------------------------------------
-TABLE 1 QUESTION AND ANSWER
+TABLE 1:-QUESTION AND ANSWER
 -------------------------------------------------------------------------------------------------------------------------------------------------
 
 
@@ -27,7 +27,7 @@ TABLE 1 QUESTION AND ANSWER
 3.2 Basic Survey and requirements
 -------------------------------------------------------------------------------------------------------------------------------------------------         
 --------------------------------------------------------------------------------------------------------------------------------------------------
-Table 2: Observation from a literature survey
+Table 2:- Observation from a literature survey
 -------------------------------------------------------------------------------------------------------------------------------------------------
 |SLNO|	|Observation from Surveys|	|Requirements|
 |1|	|weight of machine|	|it should be light in weight and easy to carry|
@@ -75,7 +75,7 @@ full body massage should be done by massage machine and it should weight nearly 
 --------------------------------------------------------------------------------------------------------------------------------------------------
 Step 1: Prepare a list of design functions
 
-      Table 5: Identified Functions
+      Table 2: Identified Functions
 --------------------------------------------------------------------------------------------------------------------------------------------------
 |sl/no|      |functions|
 |01|        |machine should have a music system|
