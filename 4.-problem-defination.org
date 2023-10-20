@@ -1,0 +1,24 @@
+-------------------------------------------------------------------------------------------------------------------------------------------------
+NEED STATEMENT:-
+  
+Our mission is to provide exceptional therapeutic massage services with primary focus on relieving mainly on muscle pain+ and promoting lasting relief and well being.
+--------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+-------------------------------------------------------------------------------------------------------------------------------------------------
+TABLE 1 QUESTION AND ANSWER
+-------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+|SL/NO |  | QUESTION                                                       |     ANSWER                  OBJ/FUN/CONS
+|1     |  |what type of machine do you want ?	                           |fully automatic machine 
+|2     |  |how many hours it should work ?	                           |2-3 hours only
+|3     |  |what should be the weight of machine ?                          |nearly 500gm max
+|4     |  | what age group you prefer machine ?                            |for everyone in our home 
+|6     |  |during a massaging would you like to adjust a pressure          |yes we want pressure adjustment
+|7     |  |Would you like the bot to play relaxing music during the massage |yes, we want pop music
+|8     |  |would you prefer machine over battery or electric power ?       |both
+|9     |  |you want full body massage at once?                             |yes,we want
+|10    |  |what sould be the budget of this machine?                       |around 3000
+|11    |  |should the machine be asthetically good or not                  |good
+|12    |  |how the massage should be procssed	                           |vibrating
