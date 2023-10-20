@@ -1,7 +1,7 @@
 -------------------------------------------------------------------------------------------------------------------------------------------------
 NEED STATEMENT:-
   
-Our mission is to provide exceptional therapeutic massage services with primary focus on relieving mainly on muscle pain+ and promoting lasting relief and well being.
+Our mission is to provide exceptional therapeutic massage services with primary focus on relieving mainly on muscular pain and promoting lasting relief and well being.
 --------------------------------------------------------------------------------------------------------------------------------------------------
 
 
@@ -24,12 +24,68 @@ TABLE 1 QUESTION AND ANSWER
 |11    |  |how the massage should be procssed	                           |vibrating||function|
 
 --------------------------------------------------------------------------------------------------------------------------------------------------
-3.2 IDENTIFYING CLIENT^S OBJECTIVES
+3.2 Basic Survey and requirements
+-------------------------------------------------------------------------------------------------------------------------------------------------         
+--------------------------------------------------------------------------------------------------------------------------------------------------
+Table 2: Observation from a literature survey
+-------------------------------------------------------------------------------------------------------------------------------------------------
+|SLNO|	|Observation from Surveys|	|Requirements|
+|1|	|weight of machine|	|it should be light in weight and easy to carry|
+|2|	|cost|	|it should be minimum|
+|3|	|material to be used|	|which are easily available in market|
+|4|	|durability|	|withstand pressure or damage|
+
+
+--------------------------------------------------------------------------------------------------------------------------------------------------
+3.2 IDENTIFYING CLIENT'S OBJECTIVES
 --------------------------------------------------------------------------------------------------------------------------------------------------
 --------------------------------------------------------------------------------------------------------------------------------------------------
  TABLE 1:- OBJECTIVES IDENTIFIED
+ Step 1: Prepare a list of design objectives
 --------------------------------------------------------------------------------------------------------------------------------------------------
 |SL/NO|                 |OBJECTIVES|
+|1|                 |machine should be fully automatic|
+|2|                 |mainly on deep tissue massage is needed|
+|3|                  |machine should be prefered for everyone in home|
+|4|                  |machine should have a pressure adjustment|
+|5|                  |Aesthetically good looking|
+
+problem version 3.2.1 
+          design a machine which should be fully automatic ,it is mainly needed for deep tissue massaging it is prefered for everyone in the home 
+it should have pressure adjustment system in it and aesthetically looking good for usage.....
+
+--------------------------------------------------------------------------------------------------------------------------------------------------
+3.3 Identify constraints
+--------------------------------------------------------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------------------------------------------------------------
+Step 1: Prepare a list of design constraints
+
+                                                   Table 3: Identify constraints 
+--------------------------------------------------------------------------------------------------------------------------------------------------
+|sl/no|                   |constraint|
+|01| |machine should work max for 2-3hours|
+|02| |machine should able to do full body massage|
+|03| |machine should weight nearly 500gm max|
+
+problem version 3.2.2
+               design a machine which should be fully automatic ,it is mainly needed for deep tissue massaging it is prefered for everyone in the home it should have pressure adjustment system in it and aesthetically looking good for usage and machine should  able to work max for 2-3hour,
+full body massage should be done by massage machine and it should weight nearly 500max so it is easily handlable...
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+3.5 Establish Functions
+--------------------------------------------------------------------------------------------------------------------------------------------------
+Step 1: Prepare a list of design functions
+
+      Table 5: Identified Functions
+--------------------------------------------------------------------------------------------------------------------------------------------------
+|sl/no|      |functions|
+|01|        |machine should have a music system|
+|02|        |machine should work on both battery and electric power|
+|03|          |machine should able to do full body massage at once|
+|04|         |vibrating should be done|
+problem version3.2.3:-
+             design a machine which should be fully automatic ,it is mainly needed for deep tissue massaging it is prefered for everyone in the home it should have pressure adjustment system in it and aesthetically looking good for usage and machine should  able to work max for 2-3hour,
+full body massage should be done by massage machine and it should weight nearly 500max so it is easily handlable. machine should have a music system to play a relaxing music and machine should work on both battery and electric power it should able to do full body massage at once vibrating should be done so the muscular  tissue will free and you will enjoy the massage which is done by a machine.....
+
 
 
 
