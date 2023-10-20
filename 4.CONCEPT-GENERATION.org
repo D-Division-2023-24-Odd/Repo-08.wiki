@@ -9,10 +9,10 @@ Table 1: List of all identified functions
 |1]| |sense the the body|
 |2]|| auto off rather removing from skin|
 |3]||regulating vibrating level|
-|4]|| pour oil drop by drop|
+|4]||more massging techinique|
 |5]||process indication|
-|6]|| oil massaging|
-|7]|| should be able to store oil| 
+|6]||indicating start  |
+|7]||targeted massage  | 
 |8] ||cooling function|
 |9]|| on/off|
 
@@ -20,7 +20,22 @@ Table 1: List of all identified functions
 4.2 FUNCTION TREE
 
 --------------------------------------------------------------------------------------------------------------------------------------------------
---------------------------------------------------------------------------------------------------------------------------------------------------
+[[[image](https://github.com/D-Division-2023-24-Odd/Repo-08/assets/146410327/8f3750ed-d6ae-4bf1-a2d9-6356fd732e8f)]]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+-------------------------------------------------------------------------------------------------------------------------------------------------
 
 4.3 morphological chart
 --------------------------------------------------------------------------------------------------------------------------------------------------
