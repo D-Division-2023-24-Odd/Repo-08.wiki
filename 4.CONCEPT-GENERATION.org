@@ -13,7 +13,7 @@ Table 1: List of all identified functions
 |5]||process indication|
 |6]|| oil massaging|
 |7]|| should be able to store oil| 
-|8] ||cooling function\
+|8] ||cooling function|
 |9]|| on/off|
 
 --------------------------------------------------------------------------------------------------------------------------------------------------
