@@ -10,15 +10,34 @@ TABLE 1 QUESTION AND ANSWER
 -------------------------------------------------------------------------------------------------------------------------------------------------
 
 
-|SL/NO |  | QUESTION                                                       |     ANSWER                  OBJ/FUN/CONS
-|1     |  |what type of machine do you want ?	                           |fully automatic machine 
-|2     |  |how many hours it should work ?	                           |2-3 hours only
-|3     |  |what should be the weight of machine ?                          |nearly 500gm max
-|4     |  | what age group you prefer machine ?                            |for everyone in our home 
-|6     |  |during a massaging would you like to adjust a pressure          |yes we want pressure adjustment
-|7     |  |Would you like the bot to play relaxing music during the massage |yes, we want pop music
-|8     |  |would you prefer machine over battery or electric power ?       |both
-|9     |  |you want full body massage at once?                             |yes,we want
-|10    |  |what sould be the budget of this machine?                       |around 3000
-|11    |  |should the machine be asthetically good or not                  |good
-|12    |  |how the massage should be procssed	                           |vibrating
+|SL/NO |  | QUESTION                                                       |     ANSWER                    |     |  OBJ/FUN/CONS|
+|1     |  |what type of machine do you want ?	                           |fully automatic machine        | |objective|
+|2     |  |how many hours it should work ?	                           |2-3 hours only                 ||constraint|
+|3     |  |what should be the weight of machine ?                          |nearly 500gm max                ||Objective|
+|4     |  | what age group you prefer machine ?                            |for everyone in our home        | |objective|
+|5     |  |during a massaging would you like to adjust a pressure          |yes, we want pressure adjustment ||objective|
+|6     |  |Would you like the bot to play relax music during the massage   |yes, we want pop music         ||function|
+|7     |  |would you prefer machine over battery or electric power ?       |both                            ||function|
+|8   |  |you want full body massage at once?                             |yes,we want||function|
+|9    |  |what sould be the budget of this machine?                       |around 3000||constraint|
+|10    |  |should the machine be asthetically good or not                  |good||objective|
+|11    |  |how the massage should be procssed	                           |vibrating||function|
+
+
+
+
+
+Massage 	1] sense the the body
+	2] auto off rather removing from skin
+	3] regulating vibrating level
+	4] pour oil drop by drop
+	5]process indication
+	6] oil massaging
+	7] should be able to store oil 
+	8] cooling function
+	9] on/off
+
+
+
+
+
