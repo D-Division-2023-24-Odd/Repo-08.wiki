@@ -1,1 +1,0 @@
-![Screenshot (27)](https://github.com/D-Division-2023-24-Odd/Repo-08/assets/146410327/33c7230c-fa67-44de-8bf1-4270bf957caa)
