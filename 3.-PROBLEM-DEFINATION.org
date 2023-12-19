@@ -68,9 +68,10 @@ Step 1: Prepare a list of design constraints
 |03| |machine should weight nearly 500gm max|
 
 problem version 3.2.2
-               design a machine which should be fully automatic ,it is mainly needed for relaxed foot massaging it is prefered for everyone in the home it should have pressure adjustment system in it and aesthetically looking good for usage and machine should  able to work max for 2-3hour,
-full body massage should be done by massage machine and it should weight nearly 500max so it is easily handlable...
-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+               design a machine which should be fully automatic ,it is mainly needed for relaxed foot massaging it is preffered for everyone in the home it should have pressure adjustment system in it and aesthetically looking good for usage and machine should  able to work max for 2-3hour,
+full body massage should be done by massage machine and it should weight nearly 500max so it is easily handle able...
+---------------------------------------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 3.5 Establish Functions
 --------------------------------------------------------------------------------------------------------------------------------------------------
 Step 1: Prepare a list of design functions
@@ -84,7 +85,8 @@ Step 1: Prepare a list of design functions
 |04|         |vibrating should be done|
 problem version3.2.3:-
              design a machine which should be fully automatic ,it is mainly needed for relaxed foot massaging it is prefered for everyone in the home it should have pressure adjustment system in it and aesthetically looking good for usage and machine should  able to work max for 2-3hour,
-full foot massage should be done by massage machine and it should weight nearly 500max so it is easily handlable. machine should have a music system to play a relaxing music and machine should work on both battery and electric power it should able to do full foot massage at once vibrating should be done so the muscular  tissue will free and you will enjoy the massage which is done by a machine.....
+full foot massage should be done by massage machine and it should weight nearly 500max so it is easily handlable. machine should have a music system to play a relaxing music and machine should work on both battery and electric power it should able to do full foot massage at once vibrating should be done so the muscular  tissue wildone by a machine.....
+l free and you will enjoy the massage which is done by a machine.....
 
 
 
