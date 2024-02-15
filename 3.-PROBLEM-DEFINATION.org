@@ -17,7 +17,7 @@ TABLE 1:-QUESTION AND ANSWER
 |4     |  | what age group you prefer machine ?                            |for everyone in our home        | |objective|
 |5     |  |during a massaging would you like to adjust a pressure          |yes, we want pressure adjustment ||objective|
 |6     |  |Would you like the bot to play relax music during the massage   |yes, we want pop music         ||function|
-|7     |  |would you prefer machine over battery or electric power ?       |both                            ||function|
+|7     |  |would you prefer machine over battery or electric power ?       |electric                            ||function|
 |8   |  |you want full relax foot massage at once?                             |yes,we want||function|
 |9    |  |what sould be the budget of this machine?                       |around 3000||constraint|
 |10    |  |should the machine be asthetically good or not                  |good||objective|
