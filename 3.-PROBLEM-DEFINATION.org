@@ -12,8 +12,8 @@ TABLE 1:-QUESTION AND ANSWER
 
 |SL/NO |  | QUESTION                                                       |     ANSWER                    |     |  OBJ/FUN/CONS|
 |1     |  |what type of machine do you want ?	                           |fully automatic machine        | |objective|
-|2     |  |how many hours it should work ?	                           |2-3 hours only                 ||constraint|
-|3     |  |what should be the weight of machine ?                          |nearly 500gm max                ||Objective|
+|2     |  |how many hours it should work ?	                           |1-2 hours only                 ||constraint|
+|3     |  |what should be the weight of machine ?                          |nearly 1kg max                 ||Objective|
 |4     |  | what age group you prefer machine ?                            |for everyone in our home        | |objective|
 |5     |  |during a massaging would you like to adjust a pressure          |yes, we want pressure adjustment ||objective|
 |6     |  |Would you like the bot to play relax music during the massage   |yes, we want pop music         ||function|
